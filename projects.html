@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projets | Hiba Ayatallah</title>
+  <meta name="description" content="Projets de Hiba Ayatallah." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .tasks-title { font-size: 1rem; margin-top: 1rem; margin-bottom: 0.5rem; color: var(--text-main); }
+    .project-tasks { list-style-type: none; padding-left: 0; margin-bottom: 1.5rem; font-size: 0.9rem; color: var(--text-muted); }
+    .project-tasks li { position: relative; padding-left: 1.5rem; margin-bottom: 0.3rem; }
+    .project-tasks li::before { content: "•"; color: var(--color-primary); position: absolute; left: 0; font-weight: bold; }
+    .project-card { display: flex; flex-direction: column; }
+    .project-content { flex-grow: 1; display: flex; flex-direction: column; }
+    .project-links { margin-top: auto; }
+  </style>
+</head>
+<body>
+  
+  <!-- Background Blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">HA<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="education.html">Formation</a></li>
+        <li><a href="certifications.html">Certificats</a></li>
+        <li><a href="skills.html">Compétences</a></li>
+        <li><a href="projects.html">Projets</a></li>
+        <li><a href="experience.html">Expérience</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-controls">
+        <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section pt-page">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Mes Projets</h2>
+        <div class="title-underline"></div>
+        <p class="section-subtitle">Aperçu détaillé de mes projets techniques récents.</p>
+      </div>
+
+      <div class="projects-grid">
+        
+        <!-- Project: MammoScan AI -->
+        <div class="project-card card glass-card">
+          <div class="project-img-placeholder bg-pink-tint">
+            <i class="fas fa-microscope project-icon"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">MammoScan AI</h3>
+            <p class="project-desc">Développement d’un modèle de Deep Learning basé sur les CNN pour détecter le cancer du sein à partir d’images médicales mammographiques.</p>
+            <h4 class="tasks-title">Tâches réalisées :</h4>
+            <ul class="project-tasks">
+              <li>Prétraitement et organisation des images médicales mammographiques</li>
+              <li>Application de la data augmentation et entraînement d’un modèle CNN/DenseNet121</li>
+              <li>Évaluation des performances du modèle à l’aide de métriques de classification</li>
+            </ul>
+            <div class="project-tech">
+              <span>Python</span><span>TensorFlow</span><span>OpenCV</span><span>Scikit-learn</span>
+            </div>
+            <div class="project-links pt-3">
+              <a href="https://github.com/HibaAyatallah/MammoScan_AI" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Project 1: InfluenceNetwork -->
+        <div class="project-card card glass-card">
+          <div class="project-img-placeholder bg-purple-tint">
+            <i class="fas fa-project-diagram project-icon"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">InfluenceNetwork</h3>
+            <p class="project-desc">Application d’analyse des influenceurs basée sur un graphe pour étudier les relations et l’impact entre utilisateurs.</p>
+            <h4 class="tasks-title">Tâches réalisées :</h4>
+            <ul class="project-tasks">
+              <li>Conception et modélisation du graphe (nœuds et relations)</li>
+              <li>Développement backend avec Django</li>
+              <li>Intégration de Neo4j pour la gestion des données graphes</li>
+              <li>Implémentation d’algorithmes d’analyse d’influence</li>
+              <li>Manipulation et visualisation des relations entre utilisateurs</li>
+            </ul>
+            <div class="project-tech">
+              <span>Python</span><span>Django</span><span>Neo4j</span><span>Neomodel</span>
+            </div>
+            <div class="project-links pt-3">
+              <a href="https://github.com/HibaAyatallah/InfluenceNetwork" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: LanCast -->
+        <div class="project-card card glass-card">
+          <div class="project-img-placeholder bg-pink-tint">
+            <i class="fas fa-wifi project-icon"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">LanCast</h3>
+            <p class="project-desc">Application de partage local sécurisé permettant d’envoyer des fichiers via un réseau local avec un code PIN.</p>
+            <h4 class="tasks-title">Tâches réalisées :</h4>
+            <ul class="project-tasks">
+              <li>Développement de l’interface graphique avec JavaFX</li>
+              <li>Implémentation d’un serveur HTTP local embarqué</li>
+              <li>Gestion sécurisée du partage de fichiers</li>
+              <li>Mise en place du système d’authentification par PIN</li>
+              <li>Gestion de la communication réseau entre appareils</li>
+            </ul>
+            <div class="project-tech">
+              <span>Java 21</span><span>JavaFX</span><span>Serveur HTTP</span>
+            </div>
+            <div class="project-links pt-3">
+              <a href="https://github.com/HibaAyatallah/LanCast" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: FlowerShop -->
+        <div class="project-card card glass-card">
+          <div class="project-img-placeholder bg-purple-tint">
+            <i class="fas fa-seedling project-icon"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">FlowerShop</h3>
+            <p class="project-desc">Application e-commerce complète pour la vente de fleurs avec gestion des utilisateurs et des commandes.</p>
+            <h4 class="tasks-title">Tâches réalisées :</h4>
+            <ul class="project-tasks">
+              <li>Conception d’une architecture en couches</li>
+              <li>Développement des fonctionnalités CRUD (produits, commandes)</li>
+              <li>Implémentation du système d’authentification des utilisateurs</li>
+              <li>Sécurisation des mots de passe en base (SHA-256)</li>
+              <li>Gestion de la base de données relationnelle via EF Core</li>
+            </ul>
+            <div class="project-tech">
+              <span>ASP.NET Core 9</span><span>EF Core</span><span>SQL Server</span>
+            </div>
+            <div class="project-links pt-3">
+              <a href="https://github.com/HibaAyatallah/FlowerShop" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: WeatherApp -->
+        <div class="project-card card glass-card">
+          <div class="project-img-placeholder bg-pink-tint">
+            <i class="fas fa-cloud-sun project-icon"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">WeatherApp</h3>
+            <p class="project-desc">Application météo fluide qui affiche les données en temps réel à partir d’une API météo externe (OpenWeather).</p>
+            <h4 class="tasks-title">Tâches réalisées :</h4>
+            <ul class="project-tasks">
+              <li>Intégration de l’API externe OpenWeatherMap</li>
+              <li>Traitement et récupération des données JSON</li>
+              <li>Affichage dynamique et réactif des données météo</li>
+              <li>Mise en place d’un système de cache d'optimisation</li>
+              <li>Gestion et contournement des erreurs API</li>
+            </ul>
+            <div class="project-tech">
+              <span>JavaScript</span><span>Python</span><span>API</span>
+            </div>
+            <div class="project-links pt-3">
+              <a href="https://github.com/HibaAyatallah/WeatherApp" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Gestion de stock -->
+        <div class="project-card card glass-card">
+          <div class="project-img-placeholder bg-purple-tint">
+            <i class="fas fa-boxes-stacked project-icon"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Application de gestion de stock</h3>
+            <p class="project-desc">Application d'administration permettant de gérer les produits de manière intuitive, les entrées/sorties et l'historique.</p>
+            <h4 class="tasks-title">Tâches réalisées :</h4>
+            <ul class="project-tasks">
+              <li>Développement de l'architecture backend avec Django</li>
+              <li>Conception détaillée de la logique de base de données</li>
+              <li>Implémentation des opérations liées au CRUD entier</li>
+              <li>Gestion automatique de l'inventaire en temps réel</li>
+              <li>Création complète des interfaces frontend utilisateur</li>
+            </ul>
+            <div class="project-tech">
+              <span>Python</span><span>Django</span><span>MySQL</span>
+            </div>
+            <div class="project-links pt-3">
+              <!-- No GitHub link provided -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: Hotel Management System -->
+        <div class="project-card card glass-card">
+          <div class="project-img-placeholder bg-pink-tint">
+            <i class="fas fa-hotel project-icon"></i>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Hotel Management System</h3>
+            <p class="project-desc">Application web pour numériser la gestion complète des clients, gérer les chambres et fluidifier les communications.</p>
+            <h4 class="tasks-title">Tâches réalisées :</h4>
+            <ul class="project-tasks">
+              <li>Modélisation entité-relation de la BDD (clients, admin, etc.)</li>
+              <li>Développement des vues dynamiques web (frontend brut)</li>
+              <li>Création et gestion des formulaires de réservation avec alertes</li>
+              <li>Création de la boîte de réception privée admin/client</li>
+              <li>Réalisation des diagrammes d'architecture (UML/séquence)</li>
+            </ul>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>MySQL</span>
+            </div>
+            <div class="project-links pt-3">
+              <a href="https://github.com/HibaAyatallah/Hotel-Management-Systeme" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-main">
+        <a href="index.html" class="logo">HA<span>.</span></a>
+        <ul class="footer-nav">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="projects.html">Projets</a></li>
+          <li><a href="skills.html">Compétences</a></li>
+          <li><a href="experience.html">Expérience</a></li>
+        </ul>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/hiba-ayatallah-01a443273/" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/HibaAyatallah" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:ayatallah.hiba@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Hiba Ayatallah. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
